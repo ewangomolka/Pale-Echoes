@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scenes/Rooms/RoomBase.gd" id="1"]
+[ext_resource type="Script" path="res://Scenes/Rooms/EncounterController.gd" id="2"]
+
+[node name="Entrance" type="Node3D"]
+rotation = Vector3(0, 1.134464014, 0)
+script = ExtResource("1")
+room_id = &"entrance"
+display_name = "Entrance Hall"
+base_count = 1
+
+[node name="World" type="StaticBody3D" parent="."]
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="CameraAnchor" type="Marker3D" parent="."]
+position = Vector3(-8.706411455327109,18.6,23.920668877992288)
+rotation = Vector3(-0.61547971,-0.34906585,0)
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+position = Vector3(-6,0,0)
+
+[node name="ChestSpawn" type="Marker3D" parent="."]
+position = Vector3(7,0,0)
+
+[node name="ExitPoint" type="Marker3D" parent="."]
+position = Vector3(10.5,0,0)
+
+[node name="Beacon" type="Label3D" parent="ExitPoint"]
+position = Vector3(0,1,0)
+billboard = 1
+pixel_size = 0.014
+modulate = Color(0.88,0.7,0.54,1)
+text = "LOCKED"
+
+[node name="EncounterController" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="EnemySpawns" type="Node3D" parent="."]
+
+[node name="Spawn0" type="Marker3D" parent="EnemySpawns"]
+position = Vector3(5,0,0)
+
+[node name="Spawn1" type="Marker3D" parent="EnemySpawns"]
+position = Vector3(1,0,-4)
+
+[node name="Spawn2" type="Marker3D" parent="EnemySpawns"]
+position = Vector3(2,0,4)
+
+[node name="Spawn3" type="Marker3D" parent="EnemySpawns"]
+position = Vector3(8,0,-4)

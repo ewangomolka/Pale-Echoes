@@ -1,0 +1,80 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scenes/Player/Player.gd" id="1"]
+[ext_resource type="Script" path="res://Scenes/Player/PlayerInput.gd" id="2"]
+
+[ext_resource type="Script" path="res://Scripts/Combat/HealthComponent.gd" id="3"]
+[ext_resource type="Script" path="res://Scenes/Player/PlayerCombat.gd" id="4"]
+[ext_resource type="Script" path="res://Scripts/Combat/StrikeZone.gd" id="5"]
+
+[ext_resource type="Script" path="res://Scenes/Player/EchoPowers.gd" id="powers"]
+
+[sub_resource type="StandardMaterial3D" id="flash"]
+shading_mode = 0
+albedo_color = Color(1,0.18,0.2,1)
+
+[sub_resource type="CapsuleShape3D" id="body"]
+radius = 0.4
+height = 1.6
+
+[sub_resource type="StandardMaterial3D" id="ivory"]
+albedo_color = Color(0.88, 0.95, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="figure"]
+material = SubResource("ivory")
+radius = 0.4
+height = 1.6
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.28, 1)
+
+[sub_resource type="CylinderMesh" id="arrow"]
+material = SubResource("gold")
+top_radius = 0.0
+bottom_radius = 0.24
+height = 0.62
+radial_segments = 4
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.8, 0)
+shape = SubResource("body")
+
+[node name="PlayerInput" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="Figure" type="MeshInstance3D" parent="VisualRoot"]
+position = Vector3(0, 0.8, 0)
+mesh = SubResource("figure")
+
+[node name="Aim" type="MeshInstance3D" parent="VisualRoot"]
+position = Vector3(0, 0.85, -0.94)
+rotation = Vector3(-1.5707963, 0, 0)
+mesh = SubResource("arrow")
+
+[node name="Health" type="Node" parent="."]
+script = ExtResource("3")
+
+[node name="Combat" type="Node" parent="."]
+script = ExtResource("4")
+
+[node name="Strike" type="MeshInstance3D" parent="."]
+position = Vector3(0,0.06,0)
+script = ExtResource("5")
+
+[node name="Flash" type="MeshInstance3D" parent="VisualRoot"]
+visible = false
+position = Vector3(0,0.8,0)
+scale = Vector3(1.02,1.02,1.02)
+mesh = SubResource("figure")
+material_override = SubResource("flash")
+
+[node name="EchoPowers" type="Node" parent="."]
+script = ExtResource("powers")

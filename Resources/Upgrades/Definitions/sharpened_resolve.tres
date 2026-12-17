@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"sharpened_resolve"
+display_name = "Sharpened Resolve"
+description = "+25% base attack damage"
+category = 0
+maximum_stacks = 5
+effect_type = 2
+effect_value = 3

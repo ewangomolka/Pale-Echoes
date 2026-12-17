@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"executioners_whisper"
+display_name = "Executioner’s Whisper"
+description = "+50% damage below 30% HP"
+category = 0
+rarity = 1
+maximum_stacks = 1
+power = &"execution"
+effect_value = 0.5

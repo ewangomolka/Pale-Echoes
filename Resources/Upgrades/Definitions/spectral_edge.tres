@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"spectral_edge"
+display_name = "Spectral Edge"
+description = "+15% chance of double damage"
+category = 0
+rarity = 1
+maximum_stacks = 4
+power = &"critical"
+effect_value = 0.15

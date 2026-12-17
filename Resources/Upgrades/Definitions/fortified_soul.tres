@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"fortified_soul"
+display_name = "Fortified Soul"
+description = "+20 max HP and heal 20"
+category = 1
+maximum_stacks = 5
+effect_type = 0
+effect_value = 20

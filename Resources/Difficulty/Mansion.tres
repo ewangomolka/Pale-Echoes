@@ -1,0 +1,11 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Generation/DifficultyProfile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+rooms_per_step = 3
+max_steps = 3
+enemy_cap = 4
+health_step = 0.1
+damage_step = 0.1

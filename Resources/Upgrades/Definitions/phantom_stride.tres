@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"phantom_stride"
+display_name = "Phantom Stride"
+description = "Gain a second dash charge"
+category = 2
+rarity = 2
+maximum_stacks = 1
+power = &"phantom_stride"
+effect_value = 1

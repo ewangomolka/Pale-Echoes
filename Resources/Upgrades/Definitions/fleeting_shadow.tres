@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"fleeting_shadow"
+display_name = "Fleeting Shadow"
+description = "−25% base dash cooldown"
+category = 2
+maximum_stacks = 2
+effect_type = 6
+effect_value = 0.25

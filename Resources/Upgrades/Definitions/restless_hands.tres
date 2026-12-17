@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"restless_hands"
+display_name = "Restless Hands"
+description = "+20% attack speed"
+category = 0
+maximum_stacks = 4
+effect_type = 4
+effect_value = 0.2

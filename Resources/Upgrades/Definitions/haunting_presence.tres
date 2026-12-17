@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"haunting_presence"
+display_name = "Haunting Presence"
+description = "Pulse for 8 damage every 3s"
+category = 3
+rarity = 1
+maximum_stacks = 1
+power = &"haunting_presence"
+effect_value = 8

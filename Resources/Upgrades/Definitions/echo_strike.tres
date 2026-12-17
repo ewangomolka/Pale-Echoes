@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"echo_strike"
+display_name = "Echo Strike"
+description = "Repeat at half power after 0.3s"
+category = 3
+rarity = 2
+maximum_stacks = 1
+power = &"repeat"
+effect_value = 0.5

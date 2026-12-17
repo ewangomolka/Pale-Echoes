@@ -1,0 +1,14 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"veil_of_protection"
+display_name = "Veil Of Protection"
+description = "Take 15% less damage"
+category = 1
+rarity = 1
+maximum_stacks = 1
+power = &"veil"
+effect_value = 0.15

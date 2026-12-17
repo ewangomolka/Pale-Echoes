@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Scripts/Progression/EchoDefinition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"weightless_steps"
+display_name = "Weightless Steps"
+description = "+15% movement speed"
+category = 2
+maximum_stacks = 3
+effect_type = 3
+effect_value = 0.15

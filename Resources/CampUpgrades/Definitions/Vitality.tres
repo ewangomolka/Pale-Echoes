@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CampUpgradeDefinition" format=3]
+
+[ext_resource type="Script" path="res://haunted_mansion_dev_pack/starter_templates/camp_upgrade_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+purchase_id = &"vitality"
+display_name = "Hearthstone"
+description = "+5 maximum health on every run"
+cost = 10
+maximum_level = 5
+purchase_type = 0
+target_id = &"max_health"
+amount_per_level = 5.0

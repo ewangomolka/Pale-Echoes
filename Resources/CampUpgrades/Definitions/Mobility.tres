@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CampUpgradeDefinition" format=3]
+
+[ext_resource type="Script" path="res://haunted_mansion_dev_pack/starter_templates/camp_upgrade_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+purchase_id = &"wind_charm"
+display_name = "Wind Charm"
+description = "+20% selection weight for Mobility Echoes"
+cost = 15
+maximum_level = 5
+purchase_type = 2
+target_id = &"mobility"
+amount_per_level = 0.2

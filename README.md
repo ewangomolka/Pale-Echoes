@@ -1,5 +1,7 @@
 # Pale Echoes
 
+[Next Context 1](Next%20Context%201.md) covers completed milestones, deferred feedback and the proposed Windows playtest.
+
 ## Milestone 8 — Playable greybox
 
 Open project.godot in Godot 4.8 stable with GL Compatibility and press F5. If the editor was already open during setup, accept the external project settings reload or reopen the project before running. The main scene is Scenes/Main/Main.tscn.
@@ -92,6 +94,7 @@ godot --headless --path . --quit-after 5
 godot --headless --path . --script Tests/TestInputMap.gd
 godot --headless --fixed-fps 60 --path . --script Tests/TestInputAndAim.gd
 godot --headless --fixed-fps 60 --path . --script Tests/TestCombat.gd
+godot --headless --fixed-fps 60 --path . --script Tests/TestDashCollision.gd
 godot --headless --fixed-fps 60 --path . --script Tests/TestRun.gd
 godot --headless --fixed-fps 60 --path . --script Tests/TestCamp.gd
 godot --headless --fixed-fps 60 --path . --script Tests/TestSlice.gd
